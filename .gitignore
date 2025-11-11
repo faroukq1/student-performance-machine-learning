@@ -1,0 +1,73 @@
+# --------------------
+# Python / General
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environments
+3.12venv/
+env/
+venv/
+.venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Byte-compiled / cache
+*.db
+*.log
+*.pickle
+*.pkl
+*.h5
+*.ckpt
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# --------------------
+# ML / Data
+# --------------------
+data/
+datasets/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+
+# If you want datasets in repo comment these above ↑ and uncomment below ↓
+# data/raw/
+# data/processed/
+
+# --------------------
+# Model Outputs
+# --------------------
+models/
+checkpoints/
+runs/
+experiments/
+*.pt
+*.pth
+*.onnx
+
+# --------------------
+# Python Packaging
+# --------------------
+build/
+dist/
+*.egg-info/
+
+# --------------------
+# OS / Misc
+# --------------------
+.DS_Store
+Thumbs.db

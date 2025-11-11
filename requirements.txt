@@ -1,0 +1,9 @@
+# Core
+numpy
+pandas
+scikit-learn
+catboost
+matplotlib
+seaborn
+tqdm
+joblib
